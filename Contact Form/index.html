@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF_8"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <link href="styles.css" ref="stylesheet">
+    </head>
+    <body>
+        <form action="https://questions.greatfrontend.com/api/questions/contact-form"
+        method="post">
+            <div>
+                <label for="name-input">Name</label>
+                <input id="name-input" name="name" type="text" />
+            </div>
+            <div>
+                <label for="email-input">Email</label>
+                <input id="email-input" name="email" type="email" />
+            </div>
+            <div>
+                <label for="message-input">Message</label>
+                <textarea id="message-input" name="message"></textarea>
+            </div>
+            <div>
+                <button>Send</button>
+            </div>
+        </form>
+        <script src="./index.js"></script>
+    </body>
+</html>
